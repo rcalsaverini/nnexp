@@ -1,5 +1,15 @@
 # Neural Networks for Symbolic Optimization (SymReg)
 
+**Maturity: Research prototype.** The central hypothesis is exploratory; successful general symbolic optimization is not established.
+
+## What is implemented
+
+- [PointAdapter](src/nnexp/adapter/point_adapter.py): a PyTorch projection from continuous point clouds into transformer embeddings.
+- [Grammar components](src/nnexp/grammar/): EBNF and grammar-constrained logits processing.
+- Dataset-generation and sanity-check CLI components and associated tests.
+
+The [research program](docs/PROGRAM.md) describes the larger problem, and [symbolic regression](docs/EXPERIMENTS/symbolic_regression.md) describes the intended experiment. These are not evidence of a trained, validated symbolic solver. For a different approach to the same family of questions, see [Symbolic WSP](https://github.com/rcalsaverini/symbolic-wsp).
+
 This repository serves as a research sandbox for exploring the intersection of discrete symbolic manipulation and continuous deep learning optimization. The primary objective is to map combinatorial optimization problems into continuous vector spaces to leverage the representational power and gradient-based training of modern neural architectures.
 
 ## The Core Problem
